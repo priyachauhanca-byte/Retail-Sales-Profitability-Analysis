@@ -74,6 +74,22 @@ The project includes 15 SQL analysis questions:
 - Higher discount levels, particularly 30% and above, were associated with negative total profit in this dataset.
 - Same Day shipping had the shortest average shipping duration, while Standard Class had the longest.
 
+## Business Recommendations
+
+Based on the SQL analysis and business insights, the following recommendations can help improve business performance:
+
+1. **Review Loss-Making States:** Investigate pricing, discount strategies, and operational costs in states such as Texas, Illinois, and Pennsylvania to identify the reasons behind negative profitability.
+
+2. **Improve Furniture Profitability:** Review the pricing and discount strategies for Tables and Bookcases, as both sub-categories recorded negative profits.
+
+3. **Monitor Discount Strategies:** Evaluate the impact of higher discount levels, particularly discounts of 30% and above, on overall profitability before offering them.
+
+4. **Focus on Profitable Categories:** Continue monitoring the performance of Technology and Office Supplies, which generated comparatively strong profits.
+
+5. **Analyse High-Value Customers:** Review customer-level profitability alongside sales revenue to understand which customers contribute positively to business performance.
+
+6. **Monitor Shipping Performance:** Continue tracking delivery times across shipping modes to maintain efficient shipping operations.
+
 ## Data Quality Results
 
 The data quality checks identified:
