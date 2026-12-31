@@ -24,6 +24,7 @@ The dataset contains **6,449 records** with information related to:
 - Geographic information such as states, cities, and regions
 
 **Database Table:** `orderdata`
+**Dataset Source:** Provided by Ivy Professional School for educational and analytical purposes.
 
 ## SQL Concepts Used
 
